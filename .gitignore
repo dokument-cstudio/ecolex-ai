@@ -1,0 +1,12 @@
+node_modules/
+.next/
+
+# Environment files — never commit secrets
+.env
+.env.*
+!.env*.example
+
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+.vercel
